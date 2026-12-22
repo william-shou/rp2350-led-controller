@@ -27,6 +27,29 @@ This project involves a programmable LED control circuit using Raspberry Pi Pico
 
 ### Materials
 
+### Hardware
+
+| Component | Quantity | Purpose |
+|---|---:|---|
+| Raspberry Pi Pico 2 (RP2350) | 1 | Controls LEDs and processes button input |
+| Full-size breadboard | 1 | Constructs the circuit without soldering |
+| Green, yellow, and red LEDs | 3 | Displays programmed lighting patterns |
+| 220 Ω resistors | 3 | Limits current through the LEDs |
+| Tactile push button | 1 | Switches between lighting modes |
+| Jumper wires | Various | Connects circuit components |
+| Micro-USB data cable | 1 | Provides power and transfers code |
+| Digital multimeter | 1 | Tests electrical connections and resistance |
+
+### Software
+
+| Software | Purpose |
+|---|---|
+| Visual Studio Code | Code development |
+| MicroPico | Communication with the Raspberry Pi Pico 2 |
+| MicroPython | Microcontroller programming |
+| Wokwi | Circuit visualization and simulation |
+| GitHub | Version control and project documentation |
+
 <img src="docs/images/assembly/01-materials.jpg" width="480" alt="Pico 2, breadboard, jumper wires, LEDs, resistors, USB cable and multimeter">
 
 ### Software
