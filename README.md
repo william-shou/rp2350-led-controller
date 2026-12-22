@@ -22,10 +22,12 @@ This project involves a programmable LED control circuit using Raspberry Pi Pico
 </details>
 
 ## Features
-
-## Hardware and Software Requirements
-
-### Materials
+- Multiple programmable LED lighting patterns
+- Simulated traffic light sequences
+- Physical push button for switching between modes
+- Software-based button debouncing
+- Internal pull-up resistor configuration
+- GPIO-based hardware control using MicroPython
 
 ### Hardware
 
@@ -40,6 +42,8 @@ This project involves a programmable LED control circuit using Raspberry Pi Pico
 | Micro-USB data cable | 1 | Provides power and transfers code |
 | Digital multimeter | 1 | Tests electrical connections and resistance |
 
+<img src="docs/images/assembly/01-materials.jpg" width="480" alt="Pico 2, breadboard, jumper wires, LEDs, resistors, USB cable and multimeter">
+
 ### Software
 
 | Software | Purpose |
@@ -50,25 +54,52 @@ This project involves a programmable LED control circuit using Raspberry Pi Pico
 | Wokwi | Circuit visualization and simulation |
 | GitHub | Version control and project documentation |
 
-<img src="docs/images/assembly/01-materials.jpg" width="480" alt="Pico 2, breadboard, jumper wires, LEDs, resistors, USB cable and multimeter">
+### Skills Used/Learned
 
-### Software
-
-### Skills Used
+- Embedded programming using MicroPython
+- Breadboard circuit design and assembly
+- GPIO configuration and pin mapping
+- Resistor selection and LED polarity
+- Button debouncing and input handling
+- Electrical testing using a multimeter
+- Hardware and software troubleshooting
+- Circuit simulation using Wokwi
+- Version control using Git and GitHub
+- Technical documentation and schematic design
 
 ## Circuit Diagram
 
-[Wiring diagram and schematic](docs/diagrams/README.md)
+[Wiring diagram and schematic here:](docs/diagrams/README.md)
 
 ## Pin Mapping
 
+| Component | GPIO | Physical Pin | Configuration |
+|---|---|---|---|
+| Green LED | GP11 | 15 | Output |
+| Yellow LED | GP12 | 16 | Output |
+| Red LED | GP13 | 17 | Output |
+| Push button | GP15 | 20 | Input (internal pull-up) |
+| Ground | GND | 3 | Ground |
+
 ## Circuit Design and Engineering Decisions
 
-### Resistor Values and LED Polarity
+### Resistor Selection
+Each LED is connected in series with a 220 Ω resistor to limit current and protect both the LEDs and the microcontroller's GPIO pins.
 
-### Button Wiring and Internal Pull-Up
+### LED Polarity
+The anode (positive terminal) of each LED is connected to its assigned GPIO pin through a resistor, while the cathode (negative terminal) is connected to ground.
 
-## Assembly Instructions
+### Button Wiring
+The push button is connected between GP15 and ground, allowing the user to switch between lighting modes.
+
+### Internal Pull-Up Resistor
+The internal pull-up resistor keeps GP15 HIGH when the button is released. When the button is pressed, GP15 connects to ground and reads LOW. This prevents floating inputs without requiring an external pull-up resistor.
+
+### Power Supply
+The Raspberry Pi Pico 2 is powered through its Micro-USB connection and operates using 3.3 V GPIO logic.
+
+### Breadboard Design
+A solderless breadboard was selected to allow for easy circuit modifications, component testing, and troubleshooting during development.
 
 ### Pico 2 Placement
 
@@ -84,6 +115,14 @@ This project involves a programmable LED control circuit using Raspberry Pi Pico
 
 ## Installation and Setup
 
+1. Assemble the circuit according to the wiring diagram and pin mapping table.
+2. Install Visual Studio Code and the MicroPico extension.
+3. Install MicroPython firmware on the Raspberry Pi Pico 2.
+4. Connect the Raspberry Pi Pico 2 to the computer using a Micro-USB data cable.
+5. Open the project folder in Visual Studio Code.
+6. Connect to the microcontroller through MicroPico.
+7. Upload `main.py` to the Raspberry Pi Pico 2. (MicroPython v1.24.0 or later)
+8. Run the program and test the lighting modes.
 
 ## Testing and Validation
 
@@ -91,6 +130,30 @@ This project involves a programmable LED control circuit using Raspberry Pi Pico
 
 ## Challenges and Solutions
 
-## Limitations and Future Improvements
+| Challenge | Solution |
+|---|---|
+| Limiting current through the LEDs | Connected a resistor in series with each LED to prevent excessive current. |
+| Unstable push button input | Enabled the internal pull-up resistor to maintain a defined input state. |
+| Multiple inputs from a single button press | Implemented software debouncing to prevent unintended mode changes. |
+| Managing multiple lighting patterns | Used state-based programming to organize and switch between lighting modes. |
+| Compilation errors in Wokwi | Corrected incompatible comment syntax in the simulation code. |
+
+### Limitations
+
+- LED brightness is fixed and cannot be adjusted.
+- The system supports a limited number of lighting patterns.
+- A single push button limits user interaction.
+- Breadboard connections may become loose or disconnected.
+- Lighting sequences operate at predefined speeds.
+
+### Future Improvements
+
+- Implement adjustable LED brightness using pulse-width modulation (PWM).
+- Add more lighting patterns and customizable timing.
+- Incorporate additional buttons for greater control.
+- Add an OLED display to indicate the current lighting mode.
 
 ## Contributors
+
+https://github.com/william-shou (William Shou)
+https://github.com/im-mp3 (Austin Sorrell)
