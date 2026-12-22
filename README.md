@@ -2,6 +2,8 @@
 
 ## Project Overview
 
+This project involves a programmable LED control circuit using Raspberry Pi Pico 2, LEDs, resistors, and a physical push button. With the help of MicroPython and MicroPico extension in Visual Studio Code, we programmed various lighting effects and traffic light effects. This project provided us with a hands-on experience of the interaction between software and hardware.
+
 ## Completed Project Preview
 
 <img src="docs/images/final-build/controller.jpg" width="600" alt="Completed breadboard with Pico 2, three LEDs and mode button">
@@ -59,9 +61,6 @@
 
 ## Installation and Setup
 
-## Software Architecture
-
-[Software flowchart](docs/diagrams/README.md#software-flowchart)
 
 ## Testing and Validation
 
