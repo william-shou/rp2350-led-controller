@@ -4,7 +4,20 @@
 
 ## Completed Project Preview
 
+<img src="docs/images/final-build/controller.jpg" width="600" alt="Completed breadboard with Pico 2, three LEDs and mode button">
+
 <img src="docs/images/final-build/mode-switching.gif" width="600" alt="Button-controlled Pico 2 cycling through the three LED patterns">
+
+<details>
+<summary>Wiring close-ups and side views</summary>
+
+| Pico 2 connections | LEDs and resistors |
+|:---:|:---:|
+| ![Pico 2 header wiring](docs/images/final-build/pico.jpg) | ![LED and resistor connections](docs/images/final-build/leds.jpg) |
+| **View from the USB port** | **View from the push button** |
+| ![USB end of the board](docs/images/final-build/usb.jpg) | ![Button end of the board](docs/images/final-build/button.jpg) |
+
+</details>
 
 ## Features
 
