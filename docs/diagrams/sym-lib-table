@@ -1,0 +1,4 @@
+(sym_lib_table
+ (version 7)
+ (lib (name "RP2350_LED")(type "KiCad")(uri "${KIPRJMOD}/rp2350-led-controller.kicad_sym")(options "")(descr "RP2350 LED controller symbols"))
+)
